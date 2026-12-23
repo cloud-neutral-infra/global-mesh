@@ -76,3 +76,10 @@ docker compose -f deploy/docker-compose/docker-compose.yml up -d
 - Contabo 圣路易斯 (4C6G/32TB 冷备): $5.50
 - Linode 法兰克福 (Akamai 骨干): $5.00
 - Vultr 圣保罗 (边缘盲区): $3.50
+
+## License
+
+`Apache-2.0 AND LicenseRef-MITNC-1.0`
+
+- Primary license: [Apache-2.0](LICENSE)
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Cloud Neutral Infra original works and modifications only while preserving upstream/third-party notices).
